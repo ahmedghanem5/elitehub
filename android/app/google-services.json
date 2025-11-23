@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1098698964030",
+    "project_id": "elitehub-1c847",
+    "storage_bucket": "elitehub-1c847.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098698964030:android:4ea7093c030530da60a56f",
+        "android_client_info": {
+          "package_name": "com.example.carhup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfVdxn3RvPRryeLkkLg1LntWSOF0CPpkA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

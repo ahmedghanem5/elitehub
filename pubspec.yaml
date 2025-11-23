@@ -1,0 +1,38 @@
+name: carhup
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.2.1
+  cloud_firestore: ^6.1.0
+  firebase_storage: ^13.0.4
+  flutter_bloc: ^9.1.1
+  url_launcher: ^6.3.2
+  image_picker: ^1.2.1
+  shared_preferences: ^2.5.3
+  share_plus: ^12.0.1
+  firebase_messaging: ^16.0.4
+  http: ^1.2.2
+  supabase_flutter: ^2.10.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/15.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/15.png"
