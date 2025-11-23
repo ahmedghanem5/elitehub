@@ -67,6 +67,7 @@ class AdminCarListPage extends StatelessWidget {
   }
 }
 
+
 /// helper لعرض صورة العربية في الليست (Web + Mobile)
 Widget buildAdminCarImage(String path) {
   if (path.startsWith('http')) {
